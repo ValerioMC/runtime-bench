@@ -1,0 +1,2 @@
+ALTER TABLE java_bench.orders
+    ADD COLUMN IF NOT EXISTS anomaly_score DECIMAL(5,4) NOT NULL DEFAULT 0;
